@@ -1760,22 +1760,22 @@ body.modal-open {
   }
 }
 
-/* Festival photos */
-.festival-posts {
-  margin-top: 2.5rem;
+/* Festival recap */
+.festival-recap-grid {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
 }
 
-.festival-posts-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 540px) minmax(0, 1fr);
-  gap: 1.5rem;
-  align-items: start;
-  margin-top: 1rem;
+.festival-recap-grid .festival-screening {
+  grid-column: auto;
 }
 
 .festival-post-embed {
   min-width: 0;
+  width: 100%;
+  max-width: 540px;
   overflow-x: auto;
+  scroll-margin-top: calc(var(--header-h) + 1.5rem);
 }
 
 .festival-post-embed blockquote {
@@ -1784,23 +1784,12 @@ body.modal-open {
   border: 1px solid var(--line);
 }
 
-.festival-post-links {
-  display: grid;
-  justify-items: start;
-  gap: 0.75rem;
-  padding: 1.25rem;
-  border: 1px solid var(--line);
-  background: var(--night);
-}
+@media (min-width: 1080px) {
+  .festival-recap-grid {
+    grid-template-columns: minmax(0, 3fr) minmax(326px, 2fr);
+  }
 
-.festival-post-links h4 {
-  margin: 0;
-  font: 600 1.2rem var(--display);
-  text-transform: uppercase;
-}
-
-@media (max-width: 760px) {
-  .festival-posts-grid {
-    grid-template-columns: minmax(0, 1fr);
+  .festival-recap-grid .festival-screening-with-art {
+    gap: 1.5rem;
   }
 }
