@@ -1759,3 +1759,48 @@ body.modal-open {
     grid-template-columns: 1fr;
   }
 }
+
+/* Festival photos */
+.festival-posts {
+  margin-top: 2.5rem;
+}
+
+.festival-posts-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 540px) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+.festival-post-embed {
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.festival-post-embed blockquote {
+  margin: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+}
+
+.festival-post-links {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  background: var(--night);
+}
+
+.festival-post-links h4 {
+  margin: 0;
+  font: 600 1.2rem var(--display);
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .festival-posts-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
