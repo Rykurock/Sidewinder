@@ -723,6 +723,70 @@ h3 {
   transform: translate(3px, -3px);
 }
 
+
+/* AGBO PRESS FEATURE */
+.press-section {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 85% 20%, rgba(229,177,6,.105), transparent 28rem),
+    linear-gradient(135deg, #10151a 0%, #080a10 72%);
+}
+.press-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+.press-copy { min-width: 0; }
+.press-copy .section-label { margin-bottom: 1.25rem; }
+.press-copy h2 { max-width: 720px; }
+.press-copy h2 em { color: var(--accent); font-style: normal; }
+.press-copy .lead { max-width: 680px; margin: 1.6rem 0 2rem; }
+.press-cta { gap: .8rem; }
+.press-cta span { font-size: 1.1em; }
+.press-detail {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid rgba(229,177,6,.3);
+  border-top: 3px solid var(--accent);
+  background: rgba(4,5,11,.5);
+}
+.press-detail-label {
+  margin: 0 0 1.2rem;
+  color: var(--accent);
+  font-family: var(--display);
+  font-size: .8rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.press-headline {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.press-credit { color: var(--muted); font-size: .85rem; }
+.press-awards { margin-top: 1.6rem; border-top: 1px solid var(--line); }
+.press-awards div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .7rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: .82rem;
+}
+.press-awards span { color: var(--muted); }
+.press-awards strong { color: var(--paper); text-align: right; }
+
+@media (max-width: 880px) {
+  .press-inner { grid-template-columns: 1fr; }
+  .press-detail { max-width: 640px; }
+}
+@media (max-width: 520px) {
+  .press-cta { width: 100%; }
+}
+
 /* CAST */
 
 .cast-section {
